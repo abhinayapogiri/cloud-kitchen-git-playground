@@ -1,2 +1,3 @@
 # cloud-kitchen-git-playground
-Practice repo for Git &amp; GitHub internship batch
+This is my first practice update using feature/git-branch-practice branch.
+
